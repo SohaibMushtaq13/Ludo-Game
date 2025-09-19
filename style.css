@@ -3,6 +3,26 @@
   padding: 0px;
 }
 
+#heading {
+  margin-block-start: 2rem;
+  display: flex;
+  justify-content: center;
+}
+a {
+  text-align: center;
+  text-decoration: none;
+  padding: 1rem;
+  background: linear-gradient(
+    45deg,
+    red 0%,
+    yellow 25%,
+    green 50%,
+    blue 75%,
+    red 100%
+  );
+  color: white;
+}
+
 #main {
   margin-block-start: 2%;
   display: flex;
